@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Smart Number Guessing Game</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A cyberpunk-themed number guessing game with spectacular fireworks and animations">
+    <meta name="keywords" content="number guessing, game, cyberpunk, fireworks, javascript">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div align="center">
+
+        <!-- Title -->
+        <h1>Smart Number Guessing Game 🎮</h1>
+
+        <p><b>Ek number socho... main pakad lunga 😎</b></p>
+
+        <hr width="60%">
+
+        <!-- LEVEL BOX -->
+        <table border="1" width="350">
+            <tr>
+                <td align="center">
+
+                    <h3>Select Level</h3>
+
+                    <input type="radio" name="level"> Level 1 (1 to 10) <br><br>
+
+                    <input type="radio" name="level"> Level 2 (1 to 25) <br><br>
+
+                    <input type="radio" name="level"> Level 3 (1 to 50) <br><br>
+
+                    <button>Start Game ▶</button>
+
+                </td>
+            </tr>
+        </table>
+
+        <br>
+
+        <!-- INSTRUCTION BOX -->
+        <table border="1" width="500">
+            <tr>
+                <td align="left">
+
+                    <h3>Instructions 🤪</h3>
+
+                    👉 Dimag me ek number choose karo… batana mat 😏 <br><br> 👉 Phone ko mat dekhna, game ko dekhna 😜 <br><br> 👉 Jo bola jaye wahi karo warna game gussa ho jayega 😡 <br><br> 👉 Last me game tumhara number pakad lega 🔍 <br><br> 👉
+                    Agar nahi pakda… to shayad tum hacker ho 💀
+
+                </td>
+            </tr>
+        </table>
+
+        <br>
+
+        <!-- GAME AREA (initially hidden) -->
+        <div id="gameArea" style="display: none;">
+            <table border="1" width="500">
+                <tr>
+                    <td align="center">
+                        <p id="possibleNumbers"></p>
+                        <h3 id="question">Question will appear here</h3>
+                        <button id="yesBtn" onclick="answer(true)">Yes</button>
+                        <button id="noBtn" onclick="answer(false)">No</button>
+                        <br><br>
+                        <p id="guessResult" style="display: none;"></p>
+                        <button id="playAgainBtn" style="display: none;" onclick="resetGame()">Play Again</button>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <br>
+
+        <hr width="60%">
+
+        <!-- CREDIT -->
+        <p class="credit">
+            Created by: Sunil Solanki & Team BCA 🎮
+        </p>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+    <canvas id="fireworksCanvas" style="display: none; position: fixed; top: 0; left: 0; z-index: 11;"></canvas>
+
+    <div id="thankYou" style="display: none; position: fixed; top: -100px; left: 50%; transform: translateX(-50%); font-size: 3em; color: #ff00ff; text-shadow: 0 0 20px #ff00ff; font-weight: bold; z-index: 12;">🚀 Thank You! 🎆</div>
+
+    <!-- Background Logical Stickers -->
+    <div class="background-stickers">
+        <span class="sticker" style="top: 10%; left: 10%;">0101</span>
+        <span class="sticker" style="top: 20%; right: 15%;">⚡</span>
+        <span class="sticker" style="bottom: 30%; left: 20%;">⟨⟩</span>
+        <span class="sticker" style="top: 50%; right: 10%;">∑</span>
+        <span class="sticker" style="bottom: 20%; right: 20%;">∞</span>
+        <span class="sticker" style="top: 70%; left: 30%;">Δ</span>
+        <span class="sticker" style="bottom: 40%; left: 50%;">∫</span>
+        <span class="sticker" style="top: 30%; right: 30%;">π</span>
+        <span class="sticker" style="bottom: 10%; left: 70%;">λ</span>
+        <span class="sticker" style="top: 80%; right: 5%;">0110</span>
+    </div>
+
+</body>
+
+</html>

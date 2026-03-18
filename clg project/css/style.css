@@ -1,0 +1,189 @@
+body {
+    background: linear-gradient(135deg, #0f1419 0%, #1a2332 50%, #2d1b4e 100%);
+    color: #ffffff;
+    font-family: 'Courier New', monospace;
+    margin: 0;
+    padding: 20px;
+    text-shadow: 0 0 5px #00d4ff;
+    position: relative;
+    overflow-y: auto;
+}
+
+body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient(circle at 20% 80%, rgba(0, 212, 255, 0.1) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(107, 90, 224, 0.1) 0%, transparent 50%), radial-gradient(circle at 40% 40%, rgba(255, 107, 157, 0.05) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+h1,
+h3 {
+    color: #00d4ff;
+    text-shadow: 0 0 15px #00d4ff, 0 0 30px #6B5AE0;
+    font-family: 'Impact', sans-serif;
+    font-weight: bold;
+}
+
+table {
+    background: rgba(107, 90, 224, 0.08);
+    border: 2px solid #00d4ff;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(0, 212, 255, 0.4), inset 0 0 20px rgba(0, 212, 255, 0.08);
+}
+
+td {
+    color: #ffffff;
+}
+
+button {
+    background: linear-gradient(45deg, #00d4ff, #6B5AE0);
+    border: none;
+    padding: 12px 25px;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.5);
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(0, 212, 255, 0.8);
+}
+
+input[type="radio"] {
+    accent-color: #00d4ff;
+    transform: scale(1.2);
+}
+
+hr {
+    border: 1px solid #00d4ff;
+    box-shadow: 0 0 10px #00d4ff;
+}
+
+.bounce {
+    animation: bounce 0.6s;
+}
+
+@keyframes bounce {
+    0%,
+    20%,
+    53%,
+    80%,
+    100% {
+        transform: translateY(0);
+    }
+    40%,
+    43% {
+        transform: translateY(-8px);
+    }
+    70% {
+        transform: translateY(-4px);
+    }
+    90% {
+        transform: translateY(-2px);
+    }
+}
+
+.firework {
+    position: absolute;
+    bottom: 0;
+    font-size: 3em;
+    animation: shoot 3s ease-out forwards;
+    pointer-events: none;
+}
+
+.background-stickers {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -2;
+}
+
+.sticker {
+    position: absolute;
+    color: rgba(0, 212, 255, 0.3);
+    font-size: 1.5em;
+    font-weight: bold;
+    text-shadow: 0 0 5px rgba(0, 212, 255, 0.5);
+    animation: float 6s ease-in-out infinite;
+}
+
+.sticker:nth-child(odd) {
+    animation-delay: 0s;
+}
+
+.sticker:nth-child(even) {
+    animation-delay: 3s;
+}
+
+@keyframes float {
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.slideIn {
+    animation: slideIn 1s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        top: -100px;
+    }
+    to {
+        top: 50%;
+    }
+}
+
+/* INSTRUCTION BOX STYLING */
+table[width="500"] {
+    background: linear-gradient(135deg, rgba(107, 90, 224, 0.15) 0%, rgba(0, 212, 255, 0.08) 100%);
+    border: 2px solid #00d4ff;
+    border-radius: 20px;
+    box-shadow: 0 0 40px rgba(0, 212, 255, 0.5), inset 0 0 30px rgba(107, 90, 224, 0.15), 0 0 60px rgba(107, 90, 224, 0.3);
+    padding: 5px;
+    transition: all 0.3s ease;
+}
+
+table[width="500"]:hover {
+    box-shadow: 0 0 50px rgba(0, 212, 255, 0.7), inset 0 0 40px rgba(107, 90, 224, 0.2), 0 0 80px rgba(107, 90, 224, 0.4);
+    border-color: #6B5AE0;
+}
+
+table[width="500"] td {
+    padding: 25px;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+table[width="500"] h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 28px;
+    letter-spacing: 2px;
+    animation: glow 2s ease-in-out infinite;
+}
+
+@keyframes glow {
+    0%, 100% {
+        text-shadow: 0 0 15px #00d4ff, 0 0 30px #6B5AE0;
+    }
+    50% {
+        text-shadow: 0 0 25px #00d4ff, 0 0 45px #6B5AE0, 0 0 60px rgba(0, 212, 255, 0.5);
+    }
+}
